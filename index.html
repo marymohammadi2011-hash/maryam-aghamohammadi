@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101d35">
+  <meta name="description" content="وب‌سایت شخصی مریم آقامحمدی؛ فضایی برای معرفی، پروژه‌ها، نوشته‌ها و آرشیو آثار.">
+  <title>مریم آقامحمدی | وب‌سایت شخصی</title>
+  <style>
+    :root{--navy:#101d35;--navy2:#1b2b49;--cream:#f6f3eb;--paper:#fffdf8;--ink:#17243a;--muted:#6d7480;--line:#e7e2d7;--gold:#b99a65;--shadow:0 18px 55px rgba(16,29,53,.09)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--cream);color:var(--ink);font-family:Vazirmatn,IRANSans,Tahoma,sans-serif;line-height:1.9}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    .nav{position:sticky;top:0;z-index:10;background:rgba(246,243,235,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(231,226,215,.85)}.navin{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:800;letter-spacing:-.4px;color:var(--navy);font-size:17px}.brand span{color:var(--gold)}.links{display:flex;gap:25px;align-items:center;color:#505a69;font-size:13px}.links a:hover{color:var(--gold)}.menu{display:none;background:none;border:1px solid var(--line);border-radius:12px;padding:8px 12px;color:var(--navy);font:inherit}
+    .hero{padding:105px 0 90px;background:radial-gradient(ellipse at 12% 18%,rgba(185,154,101,.18),transparent 32%),linear-gradient(135deg,#101d35,#1b2b49);color:white;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid rgba(255,255,255,.1);border-radius:50%;left:-140px;bottom:-260px;box-shadow:0 0 0 45px rgba(255,255,255,.025),0 0 0 90px rgba(255,255,255,.02)}.eyebrow{font-size:12px;letter-spacing:1.5px;color:#d4bd96;margin:0 0 18px}.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.35;margin:0;letter-spacing:-2px;max-width:760px}.hero h1 span{color:#d7bd91}.intro{font-size:17px;color:#d4d9e2;max-width:610px;margin:22px 0 32px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 22px;border-radius:999px;font-size:13px;font-weight:700;border:1px solid rgba(255,255,255,.32);transition:.2s}.btn.primary{background:#d7bd91;color:#17243a;border-color:#d7bd91}.btn:hover{transform:translateY(-2px)}.hero-note{margin-top:60px;color:#aeb8c8;font-size:11px;letter-spacing:.5px}
+    section{padding:82px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:32px}.kicker{color:var(--gold);font-size:12px;font-weight:700;margin:0 0 7px}.section-head h2{font-size:30px;color:var(--navy);margin:0;letter-spacing:-.7px}.section-head p{color:var(--muted);font-size:13px;max-width:420px;margin:0}.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:24px}.panel{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:30px;box-shadow:var(--shadow)}.about-copy{font-size:15px;color:#4f5968;margin:0}.quote{background:var(--navy);color:white;border-radius:22px;padding:30px;display:flex;flex-direction:column;justify-content:space-between;min-height:230px}.quote p{font-size:22px;line-height:1.8;margin:0}.quote small{color:#c6b18b}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.item{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:24px;min-height:205px;transition:.2s}.item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.num{color:var(--gold);font-size:12px;font-weight:700}.item h3{margin:15px 0 8px;color:var(--navy);font-size:18px}.item p{color:var(--muted);font-size:13px;margin:0}.tag{display:inline-block;margin-top:18px;border:1px solid var(--line);border-radius:30px;padding:4px 10px;font-size:10px;color:#727987}
+    .writing{background:#eee9de}.writing .item{min-height:185px}.archive-box{display:flex;align-items:center;justify-content:space-between;gap:30px;background:var(--navy);color:white;padding:34px;border-radius:24px}.archive-box h3{font-size:22px;margin:0 0 8px}.archive-box p{color:#c2cad5;margin:0;font-size:13px;max-width:590px}.archive-box .btn{white-space:nowrap}
+    .contact{background:#eae5da}.contact-inner{display:flex;align-items:center;justify-content:space-between;gap:25px}.contact h2{margin:0;color:var(--navy);font-size:29px}.contact p{margin:8px 0 0;color:var(--muted);font-size:13px}
+    footer{background:#101d35;color:#aeb8c8;padding:25px 0;font-size:11px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.foot strong{color:white}
+    @media(max-width:760px){.links{display:none;position:absolute;top:75px;right:20px;left:20px;background:var(--paper);padding:16px;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);flex-direction:column;align-items:stretch;gap:10px}.links.open{display:flex}.menu{display:block}.hero{padding:78px 0 65px}.hero-note{margin-top:42px}.about-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:10px}.archive-box,.contact-inner{align-items:flex-start;flex-direction:column}.archive-box .btn{white-space:normal}section{padding:62px 0}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap navin">
+      <a class="brand" href="#home">مریم آقامحمدی<span>.</span></a>
+      <nav class="links" id="navlinks" aria-label="ناوبری اصلی">
+        <a href="#about">درباره من</a><a href="#projects">پروژه‌ها</a><a href="#writings">نوشته‌ها</a><a href="#archive">آرشیو</a><a href="#contact">ارتباط</a>
+      </nav>
+      <button class="menu" id="menubtn" aria-label="باز کردن فهرست" aria-expanded="false">فهرست ☰</button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap">
+        <p class="eyebrow">وب‌سایت شخصی · فضای ایده‌ها و تجربه‌ها</p>
+        <h1>سلام، من <span>مریم</span> هستم.</h1>
+        <p class="intro">اینجا گوشه‌ای از مسیر یادگیری، پروژه‌ها، نوشته‌ها و موضوعاتی است که برایم جالب‌اند؛ فضایی برای ثبت ایده‌ها و ساختن چیزهای تازه.</p>
+        <div class="actions"><a class="btn primary" href="#projects">دیدن پروژه‌ها</a><a class="btn" href="#about">بیشتر درباره اینجا</a></div>
+        <p class="hero-note">یادگیری · پژوهش · خلاقیت</p>
+      </div>
+    </section>
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head"><div><p class="kicker">01 / درباره</p><h2>درباره این فضا</h2></div><p>یک معرفی کوتاه از من و چیزهایی که در این وب‌سایت دنبال می‌کنم.</p></div>
+        <div class="about-grid">
+          <div class="panel"><p class="about-copy">این وب‌سایت برای جمع‌آوری و به‌اشتراک‌گذاشتن مسیر فکری و خلاقانه من ساخته شده است. به یادگیری موضوعات تازه، مطالعه، تاریخ، فلسفه و روایت ایده‌ها علاقه دارم. این صفحه به‌مرور با پروژه‌ها، یادداشت‌ها و تجربه‌های جدید کامل‌تر می‌شود.</p></div>
+          <div class="quote"><p>«هر ایده‌ای می‌تواند نقطهٔ شروع یک مسیر تازه باشد.»</p><small>یادداشت شخصی</small></div>
+        </div>
+      </div>
+    </section>
+    <section id="projects">
+      <div class="wrap">
+        <div class="section-head"><div><p class="kicker">02 / پروژه‌ها</p><h2>پروژه‌ها و تجربه‌ها</h2></div><p>نمونه‌هایی از کارهایی که انجام داده‌ام یا در حال توسعه آن‌ها هستم.</p></div>
+        <div class="cards">
+          <article class="item"><span class="num">PROJECT 01</span><h3>پژوهش و تاریخ</h3><p>یادداشت‌ها و پروژه‌های پژوهشی درباره تاریخ، تمدن‌ها و روایت گذشته.</p><span class="tag">پژوهش</span></article>
+          <article class="item"><span class="num">PROJECT 02</span><h3>روایت مستند</h3><p>ایده‌پردازی برای روایت‌های تصویری و مستند با رویکردی داستان‌محور.</p><span class="tag">رسانه و روایت</span></article>
+          <article class="item"><span class="num">PROJECT 03</span><h3>ایده‌های دیجیتال</h3><p>تجربه‌کردن ابزارهای دیجیتال و هوش مصنوعی برای ساخت آثار خلاقانه.</p><span class="tag">خلاقیت</span></article>
+        </div>
+      </div>
+    </section>
+    <section class="writing" id="writings">
+      <div class="wrap">
+        <div class="section-head"><div><p class="kicker">03 / نوشته‌ها</p><h2>یادداشت‌ها و نوشته‌ها</h2></div><p>جایی برای ثبت فکرها، خلاصه مطالعه‌ها و نوشته‌هایی که ارزش نگه‌داشتن دارند.</p></div>
+        <div class="cards">
+          <article class="item"><span class="num">NOTES 01</span><h3>یادداشت‌های مطالعاتی</h3><p>نکته‌ها و آموخته‌هایی از کتاب‌ها، درس‌ها و منابع گوناگون.</p></article>
+          <article class="item"><span class="num">NOTES 02</span><h3>تاریخ و تمدن</h3><p>پرسش‌ها و روایت‌هایی درباره جهان باستان و تاریخ ملت‌ها.</p></article>
+          <article class="item"><span class="num">NOTES 03</span><h3>فلسفه و اندیشه</h3><p>ایده‌ها و تأملاتی درباره فلسفه، جامعه و شیوه‌های اندیشیدن.</p></article>
+        </div>
+      </div>
+    </section>
+    <section id="archive">
+      <div class="wrap">
+        <div class="archive-box">
+          <div><p class="kicker">04 / آرشیو</p><h3>آرشیو فایل‌ها و آثار</h3><p>این بخش برای نمایش فایل‌ها، PDFها، تصاویر و خروجی پروژه‌ها در نظر گرفته شده است. فایل‌ها پس از اضافه‌شدن به مخزن، از همین‌جا قابل مشاهده خواهند بود.</p></div>
+          <a class="btn" href="https://github.com/marymohammadi2011-hash/maryam-aghamohammadi" target="_blank" rel="noopener">مشاهده مخزن فایل‌ها ↗</a>
+        </div>
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <div class="wrap contact-inner"><div><p class="kicker">05 / ارتباط</p><h2>در حال ساختن مسیرهای تازه</h2><p>راه‌های ارتباطی عمومی در صورت نیاز، در آینده به این بخش اضافه می‌شوند.</p></div><a class="btn" style="border-color:#b99a65;color:#17243a" href="#home">بازگشت به بالا ↑</a></div>
+    </section>
+  </main>
+  <footer><div class="wrap foot"><span>© <span id="year"></span> <strong>مریم آقامحمدی</strong> · همه حقوق محفوظ است.</span><span>ساخته‌شده با علاقه به یادگیری و خلاقیت</span></div></footer>
+  <script>
+    const btn=document.getElementById('menubtn'),nav=document.getElementById('navlinks');
+    btn.addEventListener('click',()=>{const open=nav.classList.toggle('open');btn.setAttribute('aria-expanded',String(open));});
+    nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');btn.setAttribute('aria-expanded','false');}));
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
