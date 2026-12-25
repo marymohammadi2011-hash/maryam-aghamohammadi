@@ -6,9 +6,11 @@
   <meta name="theme-color" content="#101d35">
   <meta name="description" content="وب‌سایت شخصی مریم آقامحمدی؛ فضایی برای معرفی، پروژه‌ها، نوشته‌ها و آرشیو آثار.">
   <title>مریم آقامحمدی | وب‌سایت شخصی</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-Variable-font-face.css" rel="stylesheet">
   <style>
     :root{--navy:#101d35;--navy2:#1b2b49;--cream:#f6f3eb;--paper:#fffdf8;--ink:#17243a;--muted:#6d7480;--line:#e7e2d7;--gold:#b99a65;--shadow:0 18px 55px rgba(16,29,53,.09)}
-    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--cream);color:var(--ink);font-family:Vazirmatn,IRANSans,Tahoma,sans-serif;line-height:1.9}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--cream);color:var(--ink);font-family:Vazirmatn,IRANSans,Tahoma,sans-serif;font-weight:400;line-height:1.9}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
     .nav{position:sticky;top:0;z-index:10;background:rgba(246,243,235,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(231,226,215,.85)}.navin{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:800;letter-spacing:-.4px;color:var(--navy);font-size:17px}.brand span{color:var(--gold)}.links{display:flex;gap:25px;align-items:center;color:#505a69;font-size:13px}.links a:hover{color:var(--gold)}.menu{display:none;background:none;border:1px solid var(--line);border-radius:12px;padding:8px 12px;color:var(--navy);font:inherit}
     .hero{padding:105px 0 90px;background:radial-gradient(ellipse at 12% 18%,rgba(185,154,101,.18),transparent 32%),linear-gradient(135deg,#101d35,#1b2b49);color:white;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid rgba(255,255,255,.1);border-radius:50%;left:-140px;bottom:-260px;box-shadow:0 0 0 45px rgba(255,255,255,.025),0 0 0 90px rgba(255,255,255,.02)}.eyebrow{font-size:12px;letter-spacing:1.5px;color:#d4bd96;margin:0 0 18px}.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.35;margin:0;letter-spacing:-2px;max-width:760px}.hero h1 span{color:#d7bd91}.intro{font-size:17px;color:#d4d9e2;max-width:610px;margin:22px 0 32px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 22px;border-radius:999px;font-size:13px;font-weight:700;border:1px solid rgba(255,255,255,.32);transition:.2s}.btn.primary{background:#d7bd91;color:#17243a;border-color:#d7bd91}.btn:hover{transform:translateY(-2px)}.hero-note{margin-top:60px;color:#aeb8c8;font-size:11px;letter-spacing:.5px}
     section{padding:82px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:32px}.kicker{color:var(--gold);font-size:12px;font-weight:700;margin:0 0 7px}.section-head h2{font-size:30px;color:var(--navy);margin:0;letter-spacing:-.7px}.section-head p{color:var(--muted);font-size:13px;max-width:420px;margin:0}.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:24px}.panel{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:30px;box-shadow:var(--shadow)}.about-copy{font-size:15px;color:#4f5968;margin:0}.quote{background:var(--navy);color:white;border-radius:22px;padding:30px;display:flex;flex-direction:column;justify-content:space-between;min-height:230px}.quote p{font-size:22px;line-height:1.8;margin:0}.quote small{color:#c6b18b}
@@ -71,9 +73,10 @@
     </section>
     <section id="archive">
       <div class="wrap">
+        <div class="section-head"><div><p class="kicker">04 / آرشیو</p><h2>آرشیو فایل‌ها و آثار</h2></div><p>فایل نمونه برای آزمایش مشاهده و دریافت PDF؛ فایل‌های تازه به‌مرور به این بخش اضافه می‌شوند.</p></div>
         <div class="archive-box">
-          <div><p class="kicker">04 / آرشیو</p><h3>آرشیو فایل‌ها و آثار</h3><p>این بخش برای نمایش فایل‌ها، PDFها، تصاویر و خروجی پروژه‌ها در نظر گرفته شده است. فایل‌ها پس از اضافه‌شدن به مخزن، از همین‌جا قابل مشاهده خواهند بود.</p></div>
-          <a class="btn" href="https://github.com/marymohammadi2011-hash/maryam-aghamohammadi" target="_blank" rel="noopener">مشاهده مخزن فایل‌ها ↗</a>
+          <div><p class="kicker">PDF · 01</p><h3>فایل آزمایشی آرشیو</h3><p>یک سند نمونه برای بررسی عملکرد پیوندها و دریافت فایل از وب‌سایت.</p></div>
+          <div class="actions"><a class="btn primary" href="./assets/archive-test.pdf" target="_blank" rel="noopener">مشاهده PDF آزمایشی ↗</a><a class="btn" href="https://github.com/marymohammadi2011-hash/maryam-aghamohammadi/tree/main/assets" target="_blank" rel="noopener">فهرست فایل‌ها در GitHub</a></div>
         </div>
       </div>
     </section>
